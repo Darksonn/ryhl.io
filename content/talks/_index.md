@@ -3,11 +3,17 @@ title = "Conference Talks & Podcasts"
 template = "talks.html"
 
 [[extra.talks]]
-title = "Opening Keynote"
-url = "https://rustlab.it/"
+title = "Making the standard library less special"
+url = "https://rustlab.it/talks/making-the-standard-library-less-special"
 date = "2026"
 event = "RustLab"
 keynote = true
+
+[[extra.talks]]
+title = "Using Rust for out-of-tree kernel drivers"
+url = "https://www.youtube.com/watch?v=zPj-gFWLpk0"
+date = "2026"
+event = "Linux Plumbers"
 
 [[extra.talks]]
 title = "Rust for Linux Live"

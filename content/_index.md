@@ -11,6 +11,12 @@ highlighted_articles = [
 ]
 
 [[extra.featured_talks]]
+title = "Using Rust for out-of-tree kernel drivers"
+url = "https://www.youtube.com/watch?v=zPj-gFWLpk0"
+date = "2026"
+event = "Linux Plumbers"
+
+[[extra.featured_talks]]
 title = "Why Rust is different"
 url = "https://newsletter.pragmaticengineer.com/p/why-rust-is-different-with-alice"
 date = "2026"
